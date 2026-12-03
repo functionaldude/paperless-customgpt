@@ -4,9 +4,9 @@ import org.springframework.boot.gradle.tasks.bundling.BootBuildImage
 plugins {
   alias(libs.plugins.kotlin.jvm)
   alias(libs.plugins.kotlin.spring)
-  id("org.springframework.boot") version "4.1.2"
+  id("org.springframework.boot") version "4.2.0"
 	id("io.spring.dependency-management") version "1.1.7"
-  id("org.jooq.jooq-codegen-gradle") version "3.21.9"
+  id("org.jooq.jooq-codegen-gradle") version "3.21.10"
 }
 
 group = "com.functionaldude"
@@ -48,7 +48,7 @@ dependencies {
   implementation("dev.langchain4j:langchain4j-ollama")
   implementation("dev.langchain4j:langchain4j-pgvector")
   implementation("org.springframework.ai:spring-ai-starter-mcp-server-webmvc")
-  implementation("org.springaicommunity:mcp-server-security:0.1.14")
+  implementation("org.springaicommunity:mcp-server-security:0.1.15")
   implementation("org.apache.pdfbox:pdfbox:3.0.8")
 
   developmentOnly("org.springframework.boot:spring-boot-devtools")
@@ -69,9 +69,9 @@ dependencies {
 
 dependencyManagement {
 	imports {
-		mavenBom("org.springframework.modulith:spring-modulith-bom:2.1.2")
-    mavenBom("org.springframework.ai:spring-ai-bom:2.0.2")
-    mavenBom("dev.langchain4j:langchain4j-bom:1.23.0")
+		mavenBom("org.springframework.modulith:spring-modulith-bom:2.2.0")
+    mavenBom("org.springframework.ai:spring-ai-bom:2.1.0")
+    mavenBom("dev.langchain4j:langchain4j-bom:1.24.1")
 	}
 }
 
