@@ -48,7 +48,7 @@ dependencies {
   implementation("dev.langchain4j:langchain4j-ollama")
   implementation("dev.langchain4j:langchain4j-pgvector")
   implementation("org.springframework.ai:spring-ai-starter-mcp-server-webmvc")
-  implementation("org.springaicommunity:mcp-server-security:0.1.15")
+  implementation("org.springaicommunity:mcp-server-security:0.2.0")
   implementation("org.apache.pdfbox:pdfbox:3.0.8")
 
   developmentOnly("org.springframework.boot:spring-boot-devtools")
